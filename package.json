@@ -1,0 +1,16 @@
+{
+  "name": "wakamai-cli",
+  "version": "1.0.0",
+  "description": "alternative CLI wrapper for the Wakamai Fondue engine",
+  "bin": "main.js",
+  "license": "ISC",
+  "author": "frutadoconde",
+  "type": "module",
+  "devDependencies": {
+    "@wakamai-fondue/engine": "github:frutadoconde/wakamai-fondue-engine",
+    "commander": "^14.0.3"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
